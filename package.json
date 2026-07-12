@@ -1,0 +1,11 @@
+{
+  "name": "lbs-usingai",
+  "private": true,
+  "description": "Slide deck — AI를 잘 쓴다는 것은 무엇일까 (tests for deck navigation and structure)",
+  "scripts": {
+    "test": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0"
+  }
+}
